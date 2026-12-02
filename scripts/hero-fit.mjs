@@ -1,6 +1,6 @@
 // Measures what lib/hero-fit.mts and the --hero-need steps in app/globals.css are built on, and checks the result.
 //
-// 1. For the plain hero and the raft-giveaway hero, at every phone width, in Chrome's and Safari's engines:
+// 1. For the hero, at every phone width, in Chrome's and Safari's engines:
 //    how much room the hero needs under its picture (picture bottom to button bottom). Text wraps differently
 //    from width to width and from engine to engine, so a few sample sizes are not enough.
 // 2. On real phone screen sizes: whether the button is on the first screen, and by how much.
@@ -22,7 +22,7 @@ try { pw = require('playwright') } catch { console.error('Playwright is not inst
 
 const BASE = (process.argv[2] ?? 'https://bio.mapltours.com').replace(/\/$/, '')
 const FROM = Number(process.argv[3] ?? 280), TO = Number(process.argv[4] ?? 479)
-const VARIANTS = [['plain', '/'], ['raft', '/?utm_source=meta&utm_content=raft_giveaway']]
+const VARIANTS = [['plain', '/']]
 const TRACKERS = /googletagmanager|google-analytics|analytics\.google|doubleclick|facebook|hotjar/i
 // width, height the browser gives a page with its bars showing, what it is
 const PHONES = [
@@ -34,7 +34,7 @@ const read = () => {
   const hero = document.querySelector('#top'); const media = hero.querySelector('.hero-media'); const btn = hero.querySelector('button[type=submit]')
   const lines = (sel) => { const e = hero.querySelector(sel); if (!e || !e.offsetParent) return 0; return Math.round(e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight)) }
   const b = btn.getBoundingClientRect(), m = media.getBoundingClientRect()
-  return { raft: document.documentElement.classList.contains('raft'), need: Math.round((b.bottom - m.bottom) * 10) / 10, picture: Math.round(m.height * 10) / 10, under: Math.round((innerHeight - b.bottom) * 10) / 10, iw: innerWidth, sideways: document.documentElement.scrollWidth > innerWidth, shape: `${lines('.hero-title')}/${lines('.hero-sub')}/${lines('.hero-raft-sub')}/${Math.round(hero.querySelector('.hero-tips')?.getBoundingClientRect().height ?? 0)}` }
+  return { need: Math.round((b.bottom - m.bottom) * 10) / 10, picture: Math.round(m.height * 10) / 10, under: Math.round((innerHeight - b.bottom) * 10) / 10, iw: innerWidth, sideways: document.documentElement.scrollWidth > innerWidth, shape: `${lines('.hero-title')}/${lines('.hero-sub')}/${Math.round(hero.querySelector('.hero-tips')?.getBoundingClientRect().height ?? 0)}` }
 }
 
 let cut = 0
@@ -57,12 +57,12 @@ for (const engine of ['chromium', 'webkit']) {
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(40)
       const m = await page.evaluate(read)
-      if ((vname === 'raft') !== m.raft || m.iw !== w) { console.log(`  ${engine} ${vname} ${w}px: not measured (raft ${m.raft}, width ${m.iw})`); continue }
+      if (m.iw !== w) { console.log(`  ${engine} ${vname} ${w}px: not measured (width ${m.iw})`); continue }
       needs.push([w, m.need, m.shape])
     }
     const runs = []
     for (const [w, n, shape] of needs) { const last = runs[runs.length - 1]; if (last && last.shape === shape && Math.abs(last.end - n) < 9) { last.to = w; last.end = n } else runs.push({ from: w, to: w, start: n, end: n, shape }) }
-    console.log(`\n${engine}, ${vname} hero: room needed under the picture  [lines: headline / line under it / raft line / opt-in px]`)
+    console.log(`\n${engine}, ${vname} hero: room needed under the picture  [lines: headline / line under it / opt-in px]`)
     for (const r of runs) console.log(`   ${String(r.from).padStart(3)} to ${String(r.to).padEnd(3)}  ${r.start}${r.end !== r.start ? ` to ${r.end}` : ''}px   ${r.shape}`)
     console.log(`   on real screens:`)
     for (const [w, h, what] of PHONES) {

@@ -23,7 +23,7 @@
  */
 import { createHash } from 'node:crypto'
 
-export type HeroVariant = 'plain' | 'raft'
+export type HeroVariant = 'plain'
 
 /**
  * [from, to, need at `from`, need at `to`]: what the hero needs under its
@@ -38,20 +38,16 @@ export type HeroVariant = 'plain' | 'raft'
  * it on three lines past 405px, which made the widest phones look as if
  * they needed 20px more than they do. No phone that loads the page at its
  * own width shows either.) Where the runs break:
- *  - both, 313px and 317px: the headline goes from three lines to two (plain
- *    at 313px, raft at 317px); under 287px the plain hero's opt-in takes a
- *    fourth line, and the raft's prize line a fifth and a sixth;
- *  - plain, 374px: the line under the headline goes from three lines to two;
- *  - both, 409px: the opt-in goes from three lines to two (from 405px in
- *    Safari's engine, 409px in Chrome's; Chrome's is the one kept);
- *  - raft, 355px and 375px: the prize line goes from four lines to three, and
- *    is back on four at 373 and 374px, where the panel is a pixel too wide
- *    for the small raft thumbnail (the 340px container query);
- *  - raft, 441px and 472px: the prize line takes one line fewer at each.
+ *  - 313px: the headline goes from three lines to two; under 287px the
+ *    opt-in takes a fourth line;
+ *  - 374px: the line under the headline goes from three lines to two;
+ *  - 409px: the opt-in goes from three lines to two (from 405px in Safari's
+ *    engine, 409px in Chrome's; Chrome's is the one kept).
+ * Until Dec 2 2026 a second hero, for visitors from the raft giveaway's ad,
+ * was measured beside this one; it went with the giveaway.
  */
 export const HERO_NEEDS: Record<HeroVariant, Array<[number, number, number, number]>> = {
   plain: [[280, 286, 411.6, 411.6], [287, 312, 391.6, 391.6], [313, 373, 360.4, 360.4], [374, 408, 336.4, 341.9], [409, 479, 322, 333.7]],
-  raft: [[280, 281, 546.7, 546.7], [282, 288, 528.7, 528.7], [289, 312, 505.5, 505.5], [313, 316, 482.3, 482.3], [317, 354, 451.1, 451.1], [355, 372, 427.9, 427.9], [373, 374, 451.1, 451.1], [375, 408, 427.9, 433.4], [409, 440, 413.6, 418.8], [441, 471, 400.9, 405.9], [472, 479, 386.5, 387.7]],
 }
 
 /** Space kept between the button and the bottom edge of the screen. */
@@ -61,7 +57,6 @@ export const HERO_PICTURE_MIN = 100
 /** What the picture has always been on a phone: a share of the screen's height, capped. */
 export const HERO_PICTURE: Record<HeroVariant, { share: number; cap: number }> = {
   plain: { share: 0.46, cap: 380 },
-  raft: { share: 0.34, cap: 300 },
 }
 /** The steps apply up to this width; wider than a phone the hero is laid out differently or is not short. */
 export const HERO_FIT_MAX_WIDTH = 479
@@ -76,7 +71,7 @@ export function measuredNeed(width: number, variant: HeroVariant): number | null
   return to === from ? atFrom : atFrom + ((atTo - atFrom) * (width - from)) / (to - from)
 }
 
-export interface NeedStep { from: number; to: number; plain?: number; raft?: number }
+export interface NeedStep { from: number; to: number; plain?: number }
 
 /**
  * The --hero-need steps as the stylesheet declares them, in order. Reads the
@@ -86,16 +81,14 @@ export interface NeedStep { from: number; to: number; plain?: number; raft?: num
  */
 export function needSteps(css: string): NeedStep[] {
   const steps: NeedStep[] = []
-  const value = (block: string, selector: string): number | undefined => {
-    // `.hero` must not be read out of `.raft .hero`: a step may set the raft hero alone.
-    const lead = selector === '.hero' ? '(?<!\\.raft )' : ''
-    const m = new RegExp(`(^|[\\s}])${lead}${selector.replace(/[.]/g, '\\.')} \\{ --hero-need: (\\d+)px; \\}`).exec(block)
+  const value = (block: string): number | undefined => {
+    const m = /(^|[\s}])\.hero \{ --hero-need: (\d+)px; \}/.exec(block)
     return m ? Number(m[2]) : undefined
   }
   const base = /@media \(max-width: (\d+)px\) \{\s*\.hero \{ --hero-need: \d+px; \}[\s\S]*?\n\}/.exec(css)
-  if (base) steps.push({ from: 0, to: Number(base[1]), plain: value(base[0], '.hero'), raft: value(base[0], '.raft .hero') })
+  if (base) steps.push({ from: 0, to: Number(base[1]), plain: value(base[0]) })
   const re = /@media (?:\(min-width: (\d+)px\) and )?\(max-width: (\d+)px\) \{([^\n]*--hero-need[^\n]*)\}/g
-  for (let m = re.exec(css); m; m = re.exec(css)) steps.push({ from: m[1] ? Number(m[1]) : 0, to: Number(m[2]), plain: value(m[3], '.hero'), raft: value(m[3], '.raft .hero') })
+  for (let m = re.exec(css); m; m = re.exec(css)) steps.push({ from: m[1] ? Number(m[1]) : 0, to: Number(m[2]), plain: value(m[3]) })
   return steps
 }
 
@@ -141,6 +134,9 @@ export function heroCopyPrint(heroSource: string, tipsLabel: string, offer: stri
  * Measured again on Nov 21 2026, when the cheapest fare went from $22 to $21,
  * and on Nov 24 2026, when it went to $19: every run in both engines and both
  * heroes came out as before, so HERO_NEEDS and the steps in app/globals.css
- * did not change.
+ * did not change. On Dec 2 2026 the raft giveaway's hidden spans left the
+ * markup: measured in Chrome at every width from 280 to 479px on fresh loads,
+ * the live page before and the build after needed the same room, line for
+ * line, at every width (the parts removed were display:none for everyone).
  */
-export const HERO_COPY_PRINT = 'f099a524ee5d6636'
+export const HERO_COPY_PRINT = 'b80e4dfbf17cec7a'

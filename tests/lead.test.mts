@@ -363,13 +363,16 @@ test('a NEW yes that joins the segment: tips.subscribed once, after the segment 
   }
 })
 
-test('the reply says whether the request was entered in the raft draw, by the same window the email uses', async () => {
-  const { GIVEAWAY } = await import('../lib/giveaway.mts')
-  for (const [now, draw] of [[GIVEAWAY.closes - 60_000, true], [GIVEAWAY.closes, false]] as const) {
+test('the reply and the HubSpot entry say nothing of a draw: the raft giveaway closed Nov 30 2026', async () => {
+  // Inside the old entry window and after it, alike.
+  for (const now of [Date.parse('2026-11-30T12:00:00Z'), Date.parse('2026-12-02T12:00:00Z')]) {
     mock.timers.enable({ apis: ['Date'], now })
     try {
-      const { res } = await run(jsonReq({ email: 'guest@gmail.com', optIn: false, optInDefault: 'unchecked' }), ctx('CA'), ENV)
-      assert.equal((await res.json()).draw, draw, new Date(now).toISOString())
+      const { res, calls } = await run(jsonReq({ email: 'guest@gmail.com', optIn: false, optInDefault: 'unchecked' }), ctx('CA'), ENV)
+      const reply = await res.json()
+      assert.equal('draw' in reply, false, new Date(now).toISOString())
+      assert.equal(reply.code, 'JAMAICA5')
+      assert.doesNotMatch(JSON.stringify(calls.map((x) => x.body ?? null)), /giveaway|martha-brae-2026/)
     } finally { mock.timers.reset() }
   }
 })

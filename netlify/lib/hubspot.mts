@@ -36,7 +36,6 @@ export const LEAD_PROPERTIES = [
   { name: 'mapl_booking_type', label: 'MAPL last booking type', type: 'string', fieldType: 'text', description: 'tour or transfer, written by mapltours.com when a booking is paid.' },
   { name: 'mapl_last_booking_at', label: 'MAPL last booking at', type: 'datetime', fieldType: 'date' },
   { name: 'mapl_bookings_total', label: 'MAPL bookings total (USD)', type: 'number', fieldType: 'number' },
-  { name: 'mapl_giveaway', label: 'MAPL giveaway entry', type: 'string', fieldType: 'text', description: 'The giveaway this address was entered in when it asked for the code (martha-brae-2026).' },
   // Trip tips (the newsletter). "yes" is written only for consent that
   // lib/tips.mts accepts, with when, where, the exact words and whether the
   // box was pre-ticked; that set is the record of who asked.
@@ -70,8 +69,6 @@ export type LeadInput = {
   source?: string
   /** Epoch ms; defaults to now. */
   at?: number
-  /** The giveaway the request entered, while one is open (emails.mts GIVEAWAY.id). */
-  giveaway?: string
   /** Present only for a valid trip tips yes. */
   tips?: TipsConsent
   /** ISO country code, when known. */
@@ -133,7 +130,6 @@ export function leadProperties(input: LeadInput): Record<string, string> {
     mapl_landing_page: input.page.slice(0, 300),
     mapl_lead_at: String(input.at ?? Date.now()),
     ...utmFromPage(input.page),
-    ...(input.giveaway ? { mapl_giveaway: input.giveaway } : {}),
     ...(input.tips ? tipsYesProperties(input.tips) : {}),
     ...(input.country ? { mapl_country: input.country } : {}),
   }

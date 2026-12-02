@@ -1,5 +1,5 @@
 import type { Context } from '@netlify/functions'
-import { COUPON, FROM, GIVEAWAY, REPLY_TO, codeEmail, giveawayOpen } from '../lib/emails.mts'
+import { COUPON, FROM, REPLY_TO, codeEmail } from '../lib/emails.mts'
 import { upsertLead } from '../lib/hubspot.mts'
 import { json, seeOther } from '../lib/http.mts'
 import { EMAIL, readLead, tipsSource } from '../lib/lead-input.mts'
@@ -104,14 +104,13 @@ export default async (req: Request, ctx: Context) => {
   const coupon = COUPON
 
   const headers = { 'List-Unsubscribe': `<mailto:${REPLY_TO}?subject=stop>` }
-  // One clock for the whole request: the email, the Resend tag and the
-  // HubSpot entry all agree on whether this address is in the raft draw.
+  // One clock for the whole request: the daily limit, the HubSpot entry and
+  // the trip tips record all read the same moment.
   const now = Date.now()
-  const giveaway = giveawayOpen(now) ? GIVEAWAY.id : undefined
   const asked = tipsConsentValid({ optIn: body.optIn, defaultShown: body.optInDefault, country: body.country })
   const heldAnswer = () => isForm
     ? seeOther(`${HOME}/?sent=1#coupon`)
-    : json(200, { ok: true, id: null, coupon: true, code: coupon.code, tips: false, draw: !!giveaway })
+    : json(200, { ok: true, id: null, coupon: true, code: coupon.code, tips: false })
 
   // This inbox already had its code emails today, by this instance's count:
   // nothing is called, not even HubSpot, so a flood costs us nothing.
@@ -122,7 +121,7 @@ export default async (req: Request, ctx: Context) => {
 
   const list = await listState(email, key)
   const crm = await upsertLead(process.env.HUBSPOT_SERVICE_KEY, {
-    email, capture: source, page, couponCode: coupon.code, source: channel === 'site' ? 'site popup' : 'bio coupon', at: now, giveaway,
+    email, capture: source, page, couponCode: coupon.code, source: channel === 'site' ? 'site popup' : 'bio coupon', at: now,
     tips: asked && list !== 'off' ? { at: now, source: tipsSource(body), text: TIPS_LABEL, defaultShown: body.optInDefault } : undefined,
     country: body.country,
   })
@@ -135,7 +134,7 @@ export default async (req: Request, ctx: Context) => {
   // A yes recorded by this request, not one standing from before.
   const newYes = !stopped && !!crm.tips?.written && crm.tips?.before !== 'yes'
   if (asked && !tips) console.warn('[lead] trip tips yes not recorded:', stopped ? 'stopped earlier' : `hubspot ${crm.status}`)
-  const tags = [{ name: 'source', value: channel }, { name: 'flow', value: 'coupon' }, { name: 'coupon', value: coupon.code.toLowerCase() }, ...(giveaway ? [{ name: 'giveaway', value: giveaway }] : []), { name: 'tips', value: tips ? 'yes' : 'no' }]
+  const tags = [{ name: 'source', value: channel }, { name: 'flow', value: 'coupon' }, { name: 'coupon', value: coupon.code.toLowerCase() }, { name: 'tips', value: tips ? 'yes' : 'no' }]
 
   // Without the secret there are no links; the email then leaves out the card
   // and the stop line rather than carry a link that fails.
@@ -148,7 +147,7 @@ export default async (req: Request, ctx: Context) => {
   if (held) {
     console.warn('[lead] code email held: this address had one in the last day')
   } else {
-    const first = codeEmail(coupon, site, now, { on: tips, ...links })
+    const first = codeEmail(coupon, site, { on: tips, ...links })
     const sent = await resend('/emails', { from: FROM, to: [email], reply_to: REPLY_TO, subject: first.subject, html: first.html, headers, tags: [...tags, { name: 'step', value: '1' }] }, key)
     if (!sent.ok) {
       memoryForget(email, now)
@@ -175,6 +174,5 @@ export default async (req: Request, ctx: Context) => {
     held ? Promise.resolve() : capiLead(req, { email, eventId: body.eventId, channel, source, page, country: body.country, now }),
   ])
   if (isForm) return seeOther(`${HOME}/?sent=1#coupon`)
-  // `draw`: this request was entered in the raft draw, so the page may say so.
-  return json(200, { ok: true, id: sentId, coupon: true, code: coupon.code, tips, draw: !!giveaway })
+  return json(200, { ok: true, id: sentId, coupon: true, code: coupon.code, tips })
 }

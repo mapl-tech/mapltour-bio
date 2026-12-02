@@ -20,29 +20,26 @@ import {
 const read = (p: string) => readFileSync(fileURLToPath(new URL(`../${p}`, import.meta.url)), 'utf8')
 const css = read('app/globals.css')
 const steps = needSteps(css)
-const VARIANTS: HeroVariant[] = ['plain', 'raft']
+const VARIANTS: HeroVariant[] = ['plain']
 
 test('the stylesheet sizes the picture from what the screen has left, on phones only', () => {
   assert.match(css, /\.hero-media \{ height: clamp\(100px, calc\(100svh - var\(--hero-need\)\), min\(46svh, 380px\)\); \}/)
-  assert.match(css, /\.raft \.hero-media \{ height: clamp\(100px, calc\(100svh - var\(--hero-need\)\), min\(34svh, 300px\)\); \}/)
   assert.equal(HERO_PICTURE_MIN, 100)
-  // The steps: one for every phone, one that narrows it for the wider ones, and two that make more room
-  // on screens under 320px (the raft hero from 316px, the plain one from 312px).
+  // The steps: one for every phone, one that narrows it for the wider ones, and one that makes more room
+  // on screens under 320px (from 312px).
   assert.deepEqual(steps, [
-    { from: 0, to: 479, plain: 377, raft: 468 },
-    { from: 381, to: 479, plain: 358, raft: 455 },
-    { from: 0, to: 316, plain: undefined, raft: 563 },
-    { from: 0, to: 312, plain: 428, raft: undefined },
+    { from: 0, to: 479, plain: 377 },
+    { from: 381, to: 479, plain: 358 },
+    { from: 0, to: 312, plain: 428 },
   ])
   for (const s of steps.slice(0, 2)) assert.equal(s.to, HERO_FIT_MAX_WIDTH)
-  // The narrow steps come last in the file, so they win over the first one where both apply.
-  assert.ok(css.indexOf('@media (max-width: 316px) { .raft .hero { --hero-need: 563px; } }') > css.indexOf('@media (min-width: 381px) and (max-width: 479px)'))
+  // The narrow step comes last in the file, so it wins over the first one where both apply.
+  assert.ok(css.indexOf('@media (max-width: 312px) { .hero { --hero-need: 428px; } }') > css.indexOf('@media (min-width: 381px) and (max-width: 479px)'))
   // There was a third step for 405px and up (370px). It came from a measurement that read the opt-in as
   // three lines there; on a fresh load it is two, and those phones need less than the step before allows.
   assert.doesNotMatch(css, /min-width: 405px\) and \(max-width: 479px\) \{ \.hero \{ --hero-need/)
-  assert.ok(css.indexOf('@media (max-width: 312px) { .hero { --hero-need: 428px; } }') > css.indexOf('@media (max-width: 316px)'))
-  // The raft rule must come after the older `.raft .hero-media` height for phones and tablets, or that one wins.
-  assert.ok(css.indexOf('.raft .hero-media { height: clamp(') > css.indexOf('@media (max-width: 899px) { .raft .hero-media { height: min(34svh, 300px); } }'))
+  // The raft giveaway's hero went with the giveaway (Dec 2 2026): no rule speaks to it any more.
+  assert.doesNotMatch(css, /\.raft\b/)
   // Desktop is untouched: from 900px the picture fills the hero.
   assert.match(css, /\.hero-media \{ position: absolute; inset: 0; height: auto; \}/)
 })
@@ -65,24 +62,18 @@ test('every measured width is covered: the step is the need plus 16px or more', 
 })
 
 test('the steps sit clear of the widths where the text wraps differently', () => {
-  // The line under the headline rewraps at 374px and the raft line at 373 to 375px. A phone's own text
+  // The line under the headline rewraps at 374px. A phone's own text
   // rendering could move that by a pixel or two, and 375px is the iPhone SE and mini, so the roomier
   // step runs to 380px.
   for (let w = 313; w <= 380; w++) assert.equal(cssNeed(steps, w, 'plain'), 377, `plain ${w}px`)
-  for (let w = 317; w <= 380; w++) assert.equal(cssNeed(steps, w, 'raft'), 468, `raft ${w}px`)
-  // Under 320px the headline is on three lines; each hero gets its roomier step exactly where it needs it,
+  // Under 320px the headline is on three lines; the roomier step starts exactly where it is needed,
   // so a 320px phone is left as it was.
   for (let w = HERO_FIT_MIN_WIDTH; w <= 312; w++) assert.equal(cssNeed(steps, w, 'plain'), 428, `plain ${w}px`)
-  for (let w = HERO_FIT_MIN_WIDTH; w <= 316; w++) assert.equal(cssNeed(steps, w, 'raft'), 563, `raft ${w}px`)
   assert.equal(cssNeed(steps, 320, 'plain'), 377)
-  assert.equal(cssNeed(steps, 320, 'raft'), 468)
   // The second step is the one an iPhone 13, 14, 15 or 16 lands on (390, 393 and 402px): it is as small as
   // the measurements allow, so those phones keep the picture they have. It serves every wider phone too:
   // the hero is at its tallest for this step at 408px (341.9px), just before the opt-in drops to two lines.
-  for (let w = 381; w <= HERO_FIT_MAX_WIDTH; w++) {
-    assert.equal(cssNeed(steps, w, 'plain'), 358, `plain ${w}px`)
-    assert.equal(cssNeed(steps, w, 'raft'), 455, `raft ${w}px`)
-  }
+  for (let w = 381; w <= HERO_FIT_MAX_WIDTH; w++) assert.equal(cssNeed(steps, w, 'plain'), 358, `plain ${w}px`)
   assert.ok(358 - (measuredNeed(408, 'plain') as number) >= HERO_CLEARANCE)
   assert.ok((measuredNeed(430, 'plain') as number) < (measuredNeed(390, 'plain') as number), 'the widest phones need less room than an iPhone 13')
   // Past a phone's width nothing is set.
@@ -110,10 +101,9 @@ test('on each of these phones the button is on the first screen, with 16px or mo
       assert.ok(after >= HERO_CLEARANCE, `${variant}, ${what} (${w} x ${h}): ${after.toFixed(1)}px under the button`)
     }
   }
-  // What it was: cut off on five of these with the plain hero, seven with the raft hero.
+  // What it was: the button was cut off on four of these.
   const cutBefore = (variant: HeroVariant) => SHORT.filter(([w, h]) => buttonClearance(w, h, variant, null) < 0).map(([w, h]) => `${w}x${h}`)
   assert.deepEqual(cutBefore('plain'), ['320x568', '360x560', '360x640', '375x548'])
-  assert.deepEqual(cutBefore('raft'), ['320x568', '360x560', '360x640', '375x548', '375x629'])
 })
 
 test('screens under 320px: a fold cover screen and a phone zoomed to 125% show the button too', () => {
@@ -123,12 +113,6 @@ test('screens under 320px: a fold cover screen and a phone zoomed to 125% show t
     assert.ok(after >= HERO_CLEARANCE, `plain, ${what} (${w} x ${h}): ${after.toFixed(1)}px under the button`)
     assert.ok(buttonClearance(w, h, 'plain', null) < 0, `plain, ${what}: it was cut off before`)
   }
-  // The raft hero is taller. On the fold cover screen its button is on the screen with the picture at its
-  // floor; on a zoomed phone it cannot fit, and is cut by less than it was.
-  assert.ok(buttonClearance(280, 653, 'raft', steps) >= 0)
-  assert.equal(pictureHeight(653, cssNeed(steps, 280, 'raft'), 'raft'), HERO_PICTURE_MIN)
-  assert.ok(buttonClearance(312, 531, 'raft', steps) < 0)
-  assert.ok(buttonClearance(312, 531, 'raft', steps) > buttonClearance(312, 531, 'raft', null))
 })
 
 test('a screen the plain hero already fitted on with room to spare is left exactly as it was', () => {
@@ -146,7 +130,7 @@ test('a screen the plain hero already fitted on with room to spare is left exact
 test('where even the smallest picture cannot make room, the button is no worse off than before', () => {
   // Screens too short to hold the picture's floor and the panel: the picture stops at 100px and the
   // button is cut, by far less than it was.
-  for (const [variant, h] of [['plain', 440], ['raft', 480]] as const) {
+  for (const [variant, h] of [['plain', 440]] as const) {
     assert.equal(pictureHeight(h, cssNeed(steps, 320, variant), variant), 100)
     assert.ok(buttonClearance(320, h, variant, steps) < 0)
     assert.ok(buttonClearance(320, h, variant, steps) >= buttonClearance(320, h, variant, null) + 60)

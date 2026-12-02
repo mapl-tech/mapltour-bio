@@ -130,7 +130,7 @@ test('the code email says how its four tours are priced from the catalogue, not 
   assert.deepEqual(named.map((t) => [t!.group, t!.tierMax]), [[true, 4], [true, 5], [true, 4], [false, null]])
   const clause = groupPriceClause(tours.tours)
   assert.equal(clause, ', and most of these have one price for your group, so a couple and a family of four pay the same')
-  const html = codeEmail(COUPON, 'bio.mapltours.com', Date.parse('2026-10-15T15:00:00Z')).html
+  const html = codeEmail(COUPON, 'bio.mapltours.com').html
   assert.ok(html.includes(`Every tour is private and picks you up at your hotel${clause}.`), 'the code email carries the sentence')
   assert.doesNotMatch(html, /most have one price for your group|family of three|\$\{|undefined/)
   // All four group prices: "each". Half or fewer: the sentence ends at the hotel pickup.

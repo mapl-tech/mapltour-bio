@@ -5,7 +5,6 @@
 // trip tips emails (tip-emails.mts), so both share one visual system.
 import offer from '../../data/offer.json' with { type: 'json' }
 import tours from '../../data/tours.json' with { type: 'json' }
-import { GIVEAWAY, giveawayOpen } from '../../lib/giveaway.mts'
 import { groupPriceClause } from '../../lib/catalogue.mts'
 
 /**
@@ -96,24 +95,6 @@ ${box('#FFFFFF', 'border:2px dashed #C9A94E;padding:24px 16px 16px;', '8px 0 16p
 `, 'center')}
 ${p(`<b>How it works:</b> book on mapltours.com. At checkout, type the code in the <b>Discount code</b> box and tap <b>Apply</b>. It comes off before you pay.`)}`
 
-// The raft giveaway's window lives in lib/giveaway.mts, shared with the
-// page's prize card so the two close at the same moment.
-export { GIVEAWAY, giveawayOpen }
-
-// Between the ride and the tours on purpose: above both, it pushed the first
-// button from 851px to 1,508px down a phone; here the ride button keeps its
-// place and the draw lands just before the tour list, where "Book it now"
-// for the raft makes the most sense.
-const giveawayBlock = () => `
-${box('#EEF4EE', 'border:1px solid #C6D8CE;padding:16px 16px 4px;', '32px 0 0', `
-  <h2 style="margin:0 0 8px;font-size:18px;line-height:1.25;">You’re in the draw for a&nbsp;raft&nbsp;for&nbsp;two</h2>
-  ${photo('raft.jpg', 'On a bamboo raft on the Martha Brae, the captain poling ahead past the raft village umbrellas', 319, 566)}
-  ${p('One winner gets a private bamboo raft for two on the Martha Brae: three slow miles of green river, a captain poling you down, and a car to and from your hotel. We draw on <b>December 1</b> and email the winner that day. Asking for the code was your entry, so there is nothing more to do.')}
-  ${p('Planning to raft anyway? Book now, and if you win, we refund your raft, up to US$128.')}
-  ${btnQuiet(link('/experience/bamboo-rafting-on-the-martha-brae', 'code_giveaway_raft'), 'Book my raft')}
-  <p style="margin:0;font-size:14px;line-height:1.55;color:#524F49;">No purchase needed, and booking does not change your odds. Open to adults in Canada (outside Quebec), the US and the UK.<br>${textLink(link('/giveaway', 'code_giveaway_rules'), 'Read the full rules')}</p>
-`)}`
-
 /** The two things the code buys, each with its own button. Equal weight on purpose. */
 const rideBlock = (content: string) => `
 ${h2('The ride from the airport')}
@@ -156,12 +137,11 @@ ${box('#F3F2EF', 'border:1px solid #DDDCD9;padding:16px;', '32px 0 0', `
  */
 export type TipsView = { on: boolean; yesUrl?: string; stopUrl?: string }
 
-const footer = (site: string, draw: boolean, tips: TipsView) => {
+const footer = (site: string, tips: TipsView) => {
   const small14 = 'font-size:14px;line-height:1.6;color:#524F49;margin:0;'
   // No promise about future emails here (owner, Sept 24 2026): the "only
   // email" and "we write once more" lines are gone. Whether someone gets
   // trip tips is decided by the recorded consent, not by this sentence.
-  void draw
   const why = tips.on
     ? `You asked for this code and for trip tips at ${site}. Tips come about twice a month, and every one has a one-tap unsubscribe.`
     : `You asked for this code at ${site}.`
@@ -179,20 +159,14 @@ const footer = (site: string, draw: boolean, tips: TipsView) => {
  * `site` is the host the guest typed the address on: the bio page by default,
  * mapltours.com for its popup. `tips` defaults to "did not ask, no links".
  */
-export const codeEmail = (c: CouponView, site = 'bio.mapltours.com', now = Date.now(), tips: TipsView = { on: false }) => {
-  const draw = giveawayOpen(now)
-  return {
-    subject: draw ? `Your ${c.label} code: ${c.code}. You’re in the raft draw too.` : `Your ${c.label} code: ${c.code}, for the ride or a tour`,
-    html: wrap(`Your ${c.label} code from MAPL Tours Jamaica`, `
+export const codeEmail = (c: CouponView, site = 'bio.mapltours.com', tips: TipsView = { on: false }) => ({
+  subject: `Your ${c.label} code: ${c.code}, for the ride or a tour`,
+  html: wrap(`Your ${c.label} code from MAPL Tours Jamaica`, `
 ${h1(`${c.label} off your airport ride or a tour. Here is your code.`)}
 ${couponBox(c)}
 ${rideBlock('code_ride')}
-${draw ? giveawayBlock() : ''}
 ${tourBlock('code_tour')}
 ${!tips.on && tips.yesUrl ? tipsCard(tips.yesUrl) : ''}
 ${reply()}
-`, draw
-      ? `${c.label} off your ride from MBJ or a private tour. Plus a private raft for two on the Martha Brae, drawn December 1.`
-      : `${c.code}: ${c.label} off your ride from MBJ or a private tour. One use, no expiry.`, footer(site, draw, tips)),
-  }
-}
+`, `${c.code}: ${c.label} off your ride from MBJ or a private tour. One use, no expiry.`, footer(site, tips)),
+})

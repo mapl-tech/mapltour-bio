@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { DM_Sans } from 'next/font/google'
 import Trackers from '@/components/Trackers'
-import { RAFT_SCRIPT } from '@/lib/giveaway.mts'
 import { LANDING_SCRIPT } from '@/lib/landing.mts'
 import './globals.css'
 
@@ -37,10 +36,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* Marks the document as scripted before first paint, so the reveal
             animation only hides content when JS is there to show it again;
-            and marks a raft-ad visit, so the hero shows the prize card from
-            the first paint (lib/giveaway.mts); and lands every arrival at
-            the top, where the code form is (lib/landing.mts). */}
-        <script dangerouslySetInnerHTML={{ __html: `document.documentElement.classList.add('js');${LANDING_SCRIPT}${RAFT_SCRIPT}` }} />
+            and lands every arrival at the top, where the code form is
+            (lib/landing.mts). */}
+        <script dangerouslySetInnerHTML={{ __html: `document.documentElement.classList.add('js');${LANDING_SCRIPT}` }} />
       </head>
       <body>
         {/* The cookie question (components/ConsentPrompt) is rendered into
