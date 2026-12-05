@@ -180,7 +180,7 @@ export default function Finder() {
                 <div className="quote-meta"><b>{zone.duration}</b> · Zone {zone.code} · {pick.reopening ? `Reopening ${pick.reopening}, bookable for stays from then` : 'Locked at checkout, nothing added at the airport'}</div>
               </div>
               <a className="btn btn-gold" href={bookHref} onClick={() => outbound('finder_book', { destination: pick.id, trip, pax })}>Book this ride</a>
-              <p className="quote-note">Next page: your dates, flight number and payment. Nothing else to fill in. Cancel within 48 hours of booking, less a 20% admin charge.</p>
+              <p className="quote-note">Next page: your dates, flight number and payment. Nothing else to fill in. Cancel within 48 hours of booking, less a 10% admin charge.</p>
             </div>
           ) : (
             <div className="quote-empty">
