@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-24T15:08:12.318Z",
+ "generatedAt": "2026-12-23T15:33:21.220Z",
  "zones": [
   {
    "code": "A",
@@ -33,15 +33,15 @@
    "label": "Negril & Runaway Bay",
    "duration": "75–90 min from MBJ",
    "count": 83,
-   "owMin": 96,
+   "owMin": 108,
    "owMax": 108,
-   "rtMin": 173
+   "rtMin": 194
   },
   {
    "code": "E",
    "label": "Ocho Rios & South Coast",
    "duration": "90–120 min from MBJ",
-   "count": 42,
+   "count": 43,
    "owMin": 108,
    "owMax": 156,
    "rtMin": 194
@@ -1204,22 +1204,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 96,
-   "rt": 173,
+   "ow": 108,
+   "rt": 194,
    "reopening": "1 Dec 2026",
    "popular": false,
    "big": [
     [
-     114,
-     205
+     120,
+     216
     ],
     [
-     137,
-     246
+     144,
+     259
     ],
     [
-     160,
-     287
+     168,
+     302
     ]
    ]
   },
@@ -1229,22 +1229,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 96,
-   "rt": 173,
+   "ow": 108,
+   "rt": 194,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     114,
-     205
+     120,
+     216
     ],
     [
-     137,
-     246
+     144,
+     259
     ],
     [
-     160,
-     287
+     168,
+     302
     ]
    ]
   },
@@ -1254,8 +1254,8 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 96,
-   "rt": 173,
+   "ow": 108,
+   "rt": 194,
    "reopening": "15 Jul 2027",
    "popular": false,
    "big": [
@@ -5016,6 +5016,31 @@
     [
      156,
      280
+    ],
+    [
+     168,
+     302
+    ]
+   ]
+  },
+  {
+   "id": "serenity-cove-resorts",
+   "name": "Serenity Cove Resorts, Ocho Rios",
+   "town": null,
+   "parish": "St. Ann",
+   "zone": "E",
+   "ow": 108,
+   "rt": 194,
+   "reopening": null,
+   "popular": false,
+   "big": [
+    [
+     120,
+     216
+    ],
+    [
+     144,
+     259
     ],
     [
      168,
