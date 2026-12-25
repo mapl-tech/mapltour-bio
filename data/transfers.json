@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:33:21.220Z",
+ "generatedAt": "2026-12-25T17:17:28.422Z",
  "zones": [
   {
    "code": "A",
@@ -32,7 +32,7 @@
    "code": "D",
    "label": "Negril & Runaway Bay",
    "duration": "75–90 min from MBJ",
-   "count": 83,
+   "count": 84,
    "owMin": 108,
    "owMax": 108,
    "rtMin": 194
@@ -5029,6 +5029,31 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
+   "ow": 108,
+   "rt": 194,
+   "reopening": null,
+   "popular": false,
+   "big": [
+    [
+     120,
+     216
+    ],
+    [
+     144,
+     259
+    ],
+    [
+     168,
+     302
+    ]
+   ]
+  },
+  {
+   "id": "ocean-cliff-hotel-negril",
+   "name": "Ocean Cliff Hotel, Negril",
+   "town": null,
+   "parish": "Westmoreland",
+   "zone": "D",
    "ow": 108,
    "rt": 194,
    "reopening": null,
