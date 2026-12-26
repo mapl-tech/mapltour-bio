@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-09-18T17:10:48.949Z",
- "totalBytes": 11508442,
+ "totalBytes": 11512830,
  "files": {
   "/media/hero-landscape.mp4": {
    "width": 960,
@@ -139,26 +139,6 @@
    "bytes": 35504,
    "quality": 62
   },
-  "/media/tours/27952003-blur.webp": {
-   "width": 24,
-   "height": 32,
-   "bytes": 136,
-   "quality": 30
-  },
-  "/media/tours/27952003.mp4": {
-   "width": 540,
-   "height": 960,
-   "bytes": 499110,
-   "fps": 24,
-   "duration": 8,
-   "maxrate": "1.2M"
-  },
-  "/media/tours/27952003.webp": {
-   "width": 720,
-   "height": 960,
-   "bytes": 58854,
-   "quality": 62
-  },
   "/media/tours/30800508-blur.webp": {
    "width": 24,
    "height": 32,
@@ -271,6 +251,26 @@
    "height": 300,
    "bytes": 28994,
    "quality": 60
+  },
+  "/media/tours/27952003-v2-blur.webp": {
+   "width": 24,
+   "height": 32,
+   "bytes": 138,
+   "quality": 30
+  },
+  "/media/tours/27952003-v2.mp4": {
+   "width": 540,
+   "height": 960,
+   "bytes": 514214,
+   "fps": 24,
+   "duration": 8,
+   "maxrate": "1.2M"
+  },
+  "/media/tours/27952003-v2.webp": {
+   "width": 720,
+   "height": 960,
+   "bytes": 48136,
+   "quality": 62
   }
  }
 }
