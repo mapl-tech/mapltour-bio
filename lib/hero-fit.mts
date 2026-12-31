@@ -138,5 +138,9 @@ export function heroCopyPrint(heroSource: string, tipsLabel: string, offer: stri
  * markup: measured in Chrome at every width from 280 to 479px on fresh loads,
  * the live page before and the build after needed the same room, line for
  * line, at every width (the parts removed were display:none for everyone).
+ * On Dec 31 2026, with Collin's Dec 30 sheet, the cheapest fare went from $19
+ * to $25: measured at every width from 280 to 479px in both engines (Chrome
+ * itself, and Safari's engine) on a local build, every run came out as in
+ * HERO_NEEDS, so only this fingerprint moved.
  */
-export const HERO_COPY_PRINT = 'b80e4dfbf17cec7a'
+export const HERO_COPY_PRINT = '85fdd284b2081b83'

@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-25T17:17:28.422Z",
+ "generatedAt": "2026-12-31T19:52:44.432Z",
  "zones": [
   {
    "code": "A",
    "label": "Montego Bay & Rose Hall",
    "duration": "Under 20 min from MBJ",
    "count": 58,
-   "owMin": 19,
+   "owMin": 25,
    "owMax": 49,
-   "rtMin": 33
+   "rtMin": 44
   },
   {
    "code": "B",
    "label": "Falmouth",
    "duration": "35–45 min from MBJ",
    "count": 8,
-   "owMin": 72,
-   "owMax": 72,
-   "rtMin": 130
+   "owMin": 78,
+   "owMax": 78,
+   "rtMin": 141
   },
   {
    "code": "C",
    "label": "Trelawny, Hanover & Lucea",
    "duration": "40–60 min from MBJ",
    "count": 8,
-   "owMin": 61,
-   "owMax": 90,
-   "rtMin": 108
+   "owMin": 55,
+   "owMax": 108,
+   "rtMin": 98
   },
   {
    "code": "D",
@@ -34,7 +34,7 @@
    "duration": "75–90 min from MBJ",
    "count": 84,
    "owMin": 108,
-   "owMax": 108,
+   "owMax": 192,
    "rtMin": 194
   },
   {
@@ -42,9 +42,9 @@
    "label": "Ocho Rios & South Coast",
    "duration": "90–120 min from MBJ",
    "count": 43,
-   "owMin": 108,
-   "owMax": 156,
-   "rtMin": 194
+   "owMin": 132,
+   "owMax": 240,
+   "rtMin": 237
   }
  ],
  "destinations": [
@@ -60,16 +60,16 @@
    "popular": true,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -79,22 +79,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": "Q1 2027",
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     49,
-     87
+     66,
+     119
     ],
     [
-     49,
-     87
+     78,
+     141
     ]
    ]
   },
@@ -104,22 +104,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": "Q1 2027",
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     49,
-     87
+     66,
+     119
     ],
     [
-     49,
-     87
+     78,
+     141
     ]
    ]
   },
@@ -129,22 +129,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": "2027",
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -154,22 +154,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 37,
-   "rt": 65,
+   "ow": 43,
+   "rt": 76,
    "reopening": "Q1 2027",
    "popular": true,
    "big": [
     [
-     43,
-     76
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -179,22 +179,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 37,
-   "rt": 65,
+   "ow": 43,
+   "rt": 76,
    "reopening": "Q1 2027",
    "popular": false,
    "big": [
     [
-     43,
-     76
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -204,22 +204,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 37,
-   "rt": 65,
+   "ow": 49,
+   "rt": 87,
    "reopening": "2027",
    "popular": false,
    "big": [
     [
-     43,
-     76
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -229,22 +229,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 31,
-   "rt": 55,
+   "ow": 37,
+   "rt": 65,
    "reopening": "18 Dec 2026",
    "popular": true,
    "big": [
     [
-     43,
-     76
+     46,
+     82
     ],
     [
-     51,
-     91
+     56,
+     100
     ],
     [
-     59,
-     106
+     65,
+     117
     ]
    ]
   },
@@ -260,12 +260,12 @@
    "popular": false,
    "big": [
     [
-     43,
-     76
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -279,18 +279,18 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 25,
-   "rt": 44,
+   "ow": 31,
+   "rt": 55,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     43,
-     76
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -304,18 +304,18 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 25,
-   "rt": 44,
+   "ow": 31,
+   "rt": 55,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     43,
-     76
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -329,18 +329,18 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 25,
-   "rt": 44,
+   "ow": 31,
+   "rt": 55,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     43,
-     76
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -354,8 +354,8 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 19,
-   "rt": 33,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
@@ -379,8 +379,8 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 19,
-   "rt": 33,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
@@ -404,22 +404,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": "Q1 2027",
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     49,
-     87
+     66,
+     119
     ],
     [
-     49,
-     87
+     78,
+     141
     ]
    ]
   },
@@ -435,16 +435,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -454,22 +454,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -479,22 +479,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": "15 Sep 2026",
    "popular": true,
    "big": [
     [
-     90,
-     162
+     101,
+     181
     ],
     [
-     108,
-     194
+     124,
+     222
     ],
     [
-     126,
-     227
+     147,
+     263
     ]
    ]
   },
@@ -504,22 +504,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     90,
-     162
+     100,
+     179
     ],
     [
-     108,
-     194
+     121,
+     218
     ],
     [
-     126,
-     227
+     143,
+     257
     ]
    ]
   },
@@ -529,22 +529,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": "15 Sep 2026",
    "popular": false,
    "big": [
     [
-     90,
-     162
+     101,
+     181
     ],
     [
-     108,
-     194
+     124,
+     222
     ],
     [
-     126,
-     227
+     147,
+     263
     ]
    ]
   },
@@ -554,22 +554,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     100,
+     179
     ],
     [
-     108,
-     194
+     121,
+     218
     ],
     [
-     126,
-     227
+     143,
+     257
     ]
    ]
   },
@@ -579,22 +579,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     100,
+     179
     ],
     [
-     108,
-     194
+     121,
+     218
     ],
     [
-     126,
-     227
+     143,
+     257
     ]
    ]
   },
@@ -604,22 +604,22 @@
    "town": null,
    "parish": "Hanover",
    "zone": "C",
-   "ow": 90,
-   "rt": 162,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     90,
-     162
+     101,
+     181
     ],
     [
-     108,
-     194
+     124,
+     222
     ],
     [
-     126,
-     227
+     147,
+     263
     ]
    ]
   },
@@ -629,22 +629,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "C",
-   "ow": 84,
-   "rt": 151,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     101,
+     181
     ],
     [
-     108,
-     194
+     124,
+     222
     ],
     [
-     126,
-     227
+     147,
+     263
     ]
    ]
   },
@@ -654,22 +654,22 @@
    "town": null,
    "parish": "Hanover",
    "zone": "C",
-   "ow": 61,
-   "rt": 108,
+   "ow": 55,
+   "rt": 98,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     70,
+     125
     ],
     [
-     108,
-     194
+     86,
+     153
     ],
     [
-     126,
-     227
+     101,
+     181
     ]
    ]
   },
@@ -679,22 +679,22 @@
    "town": null,
    "parish": "Hanover",
    "zone": "C",
-   "ow": 72,
-   "rt": 130,
+   "ow": 61,
+   "rt": 108,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     77,
+     138
     ],
     [
-     108,
-     194
+     94,
+     168
     ],
     [
-     126,
-     227
+     111,
+     199
     ]
    ]
   },
@@ -704,22 +704,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -729,22 +729,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -754,22 +754,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -779,22 +779,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": "25 Aug 2026",
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -804,22 +804,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -829,22 +829,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -854,22 +854,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -879,22 +879,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -904,22 +904,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -929,22 +929,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -954,22 +954,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -979,22 +979,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1004,22 +1004,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1029,22 +1029,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1054,22 +1054,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1079,22 +1079,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1104,22 +1104,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1129,22 +1129,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1154,22 +1154,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1179,22 +1179,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     150,
-     270
+     156,
+     280
     ],
     [
-     180,
-     323
+     192,
+     345
     ],
     [
-     210,
-     377
+     228,
+     409
     ]
    ]
   },
@@ -1204,22 +1204,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": "1 Dec 2026",
    "popular": false,
    "big": [
     [
-     120,
-     216
+     154,
+     276
     ],
     [
-     144,
-     259
+     187,
+     336
     ],
     [
-     168,
-     302
+     221,
+     396
     ]
    ]
   },
@@ -1229,22 +1229,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     154,
+     276
     ],
     [
-     144,
-     259
+     187,
+     336
     ],
     [
-     168,
-     302
+     221,
+     396
     ]
    ]
   },
@@ -1254,22 +1254,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": "15 Jul 2027",
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1279,22 +1279,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1304,22 +1304,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1329,22 +1329,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1354,22 +1354,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1379,22 +1379,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1404,22 +1404,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 120,
-   "rt": 216,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1429,22 +1429,22 @@
    "town": null,
    "parish": "St. Mary",
    "zone": "E",
-   "ow": 132,
-   "rt": 237,
+   "ow": 192,
+   "rt": 345,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     132,
-     237
+     243,
+     437
     ],
     [
-     144,
-     259
+     295,
+     530
     ],
     [
-     168,
-     302
+     346,
+     622
     ]
    ]
   },
@@ -1454,22 +1454,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1479,22 +1479,22 @@
    "town": null,
    "parish": "St. Mary",
    "zone": "E",
-   "ow": 144,
-   "rt": 259,
+   "ow": 192,
+   "rt": 345,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     144,
-     259
+     243,
+     437
     ],
     [
-     144,
-     259
+     295,
+     530
     ],
     [
-     168,
-     302
+     346,
+     622
     ]
    ]
   },
@@ -1504,22 +1504,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1535,16 +1535,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1554,22 +1554,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -1585,16 +1585,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     49,
-     87
+     77,
+     138
     ],
     [
-     49,
-     87
+     92,
+     164
     ]
    ]
   },
@@ -1604,22 +1604,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -1635,16 +1635,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -1654,22 +1654,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     100,
+     179
     ],
     [
-     108,
-     194
+     121,
+     218
     ],
     [
-     126,
-     227
+     143,
+     257
     ]
    ]
   },
@@ -1679,22 +1679,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "C",
-   "ow": 90,
-   "rt": 162,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     101,
+     181
     ],
     [
-     108,
-     194
+     124,
+     222
     ],
     [
-     126,
-     227
+     147,
+     263
     ]
    ]
   },
@@ -1704,22 +1704,22 @@
    "town": null,
    "parish": "Hanover",
    "zone": "C",
-   "ow": 90,
-   "rt": 162,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     101,
+     181
     ],
     [
-     108,
-     194
+     124,
+     222
     ],
     [
-     126,
-     227
+     147,
+     263
     ]
    ]
   },
@@ -1729,22 +1729,22 @@
    "town": null,
    "parish": "Hanover",
    "zone": "C",
-   "ow": 90,
-   "rt": 162,
+   "ow": 108,
+   "rt": 194,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     138,
+     248
     ],
     [
-     108,
-     194
+     168,
+     302
     ],
     [
-     126,
-     227
+     198,
+     355
     ]
    ]
   },
@@ -1754,22 +1754,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": true,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1779,22 +1779,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1804,22 +1804,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1829,22 +1829,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1854,22 +1854,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -1879,22 +1879,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1904,22 +1904,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -1935,16 +1935,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -1954,22 +1954,22 @@
    "town": null,
    "parish": "St. Mary",
    "zone": "E",
-   "ow": 144,
-   "rt": 259,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     144,
-     259
+     299,
+     538
     ],
     [
-     144,
-     259
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -1979,22 +1979,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -2010,16 +2010,16 @@
    "popular": false,
    "big": [
     [
-     120,
-     216
-    ],
-    [
-     144,
-     259
+     138,
+     248
     ],
     [
      168,
      302
+    ],
+    [
+     198,
+     355
     ]
    ]
   },
@@ -2035,16 +2035,16 @@
    "popular": false,
    "big": [
     [
-     120,
-     216
-    ],
-    [
-     144,
-     259
+     138,
+     248
     ],
     [
      168,
      302
+    ],
+    [
+     198,
+     355
     ]
    ]
   },
@@ -2054,22 +2054,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": "25 Aug 2026",
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -2079,22 +2079,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": "25 Aug 2026",
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2104,22 +2104,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": "1 Sep 2026",
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2135,16 +2135,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2154,22 +2154,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2179,22 +2179,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2204,22 +2204,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -2235,16 +2235,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2260,16 +2260,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2285,16 +2285,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2304,22 +2304,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 37,
+   "rt": 65,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     46,
+     82
     ],
     [
-     51,
-     91
+     56,
+     100
     ],
     [
-     59,
-     106
+     65,
+     117
     ]
    ]
   },
@@ -2329,18 +2329,18 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 31,
+   "rt": 55,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -2360,16 +2360,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2379,22 +2379,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2404,22 +2404,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2429,22 +2429,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2460,16 +2460,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2479,22 +2479,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "C",
-   "ow": 90,
-   "rt": 162,
+   "ow": 108,
+   "rt": 194,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     138,
+     248
     ],
     [
-     108,
-     194
+     168,
+     302
     ],
     [
-     126,
-     227
+     198,
+     355
     ]
    ]
   },
@@ -2504,22 +2504,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2529,22 +2529,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2554,22 +2554,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2579,22 +2579,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2604,22 +2604,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2629,22 +2629,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2654,22 +2654,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2679,22 +2679,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -2704,22 +2704,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 132,
-   "rt": 237,
+   "ow": 192,
+   "rt": 345,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     132,
-     237
+     243,
+     437
     ],
     [
-     144,
-     259
+     295,
+     530
     ],
     [
-     168,
-     302
+     346,
+     622
     ]
    ]
   },
@@ -2735,16 +2735,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -2760,16 +2760,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -2785,16 +2785,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -2810,16 +2810,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -2829,22 +2829,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2854,22 +2854,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2885,16 +2885,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2904,22 +2904,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2935,16 +2935,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -2954,22 +2954,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -2985,16 +2985,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3010,16 +3010,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3029,22 +3029,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -3054,18 +3054,18 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 31,
+   "rt": 55,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -3085,16 +3085,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3110,16 +3110,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3129,22 +3129,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -3154,22 +3154,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -3185,16 +3185,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3210,16 +3210,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3229,22 +3229,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 25,
+   "rt": 44,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     31,
+     55
     ],
     [
-     51,
-     91
+     37,
+     65
     ],
     [
-     59,
-     106
+     43,
+     76
     ]
    ]
   },
@@ -3254,22 +3254,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -3285,16 +3285,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3310,16 +3310,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3329,18 +3329,18 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 31,
+   "rt": 55,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     40,
+     72
     ],
     [
-     51,
-     91
+     50,
+     89
     ],
     [
      59,
@@ -3354,22 +3354,22 @@
    "town": null,
    "parish": "St. James",
    "zone": "A",
-   "ow": 49,
-   "rt": 87,
+   "ow": 43,
+   "rt": 76,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     49,
-     87
+     55,
+     98
     ],
     [
-     51,
-     91
+     66,
+     119
     ],
     [
-     59,
-     106
+     78,
+     141
     ]
    ]
   },
@@ -3385,16 +3385,16 @@
    "popular": false,
    "big": [
     [
-     49,
-     87
+     63,
+     113
     ],
     [
-     51,
-     91
+     77,
+     138
     ],
     [
-     59,
-     106
+     92,
+     164
     ]
    ]
   },
@@ -3404,22 +3404,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     100,
+     179
     ],
     [
-     108,
-     194
+     121,
+     218
     ],
     [
-     126,
-     227
+     143,
+     257
     ]
    ]
   },
@@ -3429,22 +3429,22 @@
    "town": null,
    "parish": "Trelawny",
    "zone": "B",
-   "ow": 72,
-   "rt": 130,
+   "ow": 78,
+   "rt": 141,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     90,
-     162
+     100,
+     179
     ],
     [
-     108,
-     194
+     121,
+     218
     ],
     [
-     126,
-     227
+     143,
+     257
     ]
    ]
   },
@@ -3454,22 +3454,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3479,22 +3479,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3504,22 +3504,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -3529,22 +3529,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -3554,22 +3554,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3579,22 +3579,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3604,22 +3604,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -3629,22 +3629,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3654,22 +3654,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3679,22 +3679,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3704,22 +3704,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3729,22 +3729,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3754,22 +3754,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -3779,22 +3779,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3804,22 +3804,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3829,22 +3829,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3854,22 +3854,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3879,22 +3879,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3904,22 +3904,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3929,22 +3929,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3954,22 +3954,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -3979,22 +3979,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4004,22 +4004,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -4029,22 +4029,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4054,22 +4054,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4079,22 +4079,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4104,22 +4104,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -4129,22 +4129,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -4154,22 +4154,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4179,22 +4179,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4204,22 +4204,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     172,
+     308
     ],
     [
-     144,
-     259
+     211,
+     379
     ],
     [
-     168,
-     302
+     250,
+     450
     ]
    ]
   },
@@ -4229,22 +4229,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 192,
+   "rt": 345,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     243,
+     437
     ],
     [
-     144,
-     259
+     295,
+     530
     ],
     [
-     168,
-     302
+     346,
+     622
     ]
    ]
   },
@@ -4254,22 +4254,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4279,22 +4279,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -4304,22 +4304,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -4329,22 +4329,22 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   },
@@ -4354,22 +4354,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4379,22 +4379,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4404,22 +4404,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4429,22 +4429,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4454,22 +4454,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 120,
+   "rt": 216,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     156,
+     280
     ],
     [
-     144,
-     259
+     192,
+     345
     ],
     [
-     168,
-     302
+     228,
+     409
     ]
    ]
   },
@@ -4485,16 +4485,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4510,16 +4510,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4535,16 +4535,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4560,16 +4560,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4585,16 +4585,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4610,16 +4610,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4635,16 +4635,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4660,16 +4660,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4685,16 +4685,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4710,16 +4710,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4735,16 +4735,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4760,16 +4760,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4785,16 +4785,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4810,16 +4810,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4835,16 +4835,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4860,16 +4860,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4885,16 +4885,16 @@
    "popular": false,
    "big": [
     [
-     132,
-     237
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -4904,22 +4904,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -4929,22 +4929,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -4954,22 +4954,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -4979,22 +4979,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -5004,22 +5004,22 @@
    "town": null,
    "parish": "St. Elizabeth",
    "zone": "E",
-   "ow": 156,
-   "rt": 280,
+   "ow": 240,
+   "rt": 431,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     156,
-     280
+     299,
+     538
     ],
     [
-     156,
-     280
+     359,
+     646
     ],
     [
-     168,
-     302
+     419,
+     753
     ]
    ]
   },
@@ -5029,22 +5029,22 @@
    "town": null,
    "parish": "St. Ann",
    "zone": "E",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     178,
+     319
     ],
     [
-     144,
-     259
+     223,
+     401
     ],
     [
-     168,
-     302
+     268,
+     482
     ]
    ]
   },
@@ -5054,26 +5054,26 @@
    "town": null,
    "parish": "Westmoreland",
    "zone": "D",
-   "ow": 108,
-   "rt": 194,
+   "ow": 132,
+   "rt": 237,
    "reopening": null,
    "popular": false,
    "big": [
     [
-     120,
-     216
+     174,
+     312
     ],
     [
-     144,
-     259
+     216,
+     388
     ],
     [
-     168,
-     302
+     258,
+     463
     ]
    ]
   }
  ],
  "roundTripDiscount": 0.1,
- "cheapestOneWay": 19
+ "cheapestOneWay": 25
 }
